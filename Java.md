@@ -1,6 +1,6 @@
 在 example 模块下，包含了一些常见 Java 使用的例子。
 
-## 最简单的使用
+## Basic
 
 ```java
 import com.safframework.rxcache.RxCache;
