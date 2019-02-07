@@ -5,7 +5,7 @@
 
 ## Java
 
-* Basic
+* [Basic](https://github.com/fengzhizi715/RxCache/wiki/Java#basic)
 * ExpireTime
 * Spring
 
