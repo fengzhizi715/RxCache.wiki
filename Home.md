@@ -1,7 +1,7 @@
 # RxCache
 RxCache 是一款支持 Java 和 Android 的 Local Cache 。目前，支持堆内存、堆外内存、磁盘缓存。
 
-# 功能特点：
+# Feature：
 
 * 拥有二级缓存：Memory、Persistence
 * 各个缓存可以拥有有效时间，超过时间缓存会过期
