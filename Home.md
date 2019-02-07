@@ -20,4 +20,4 @@ RxCache 是一款支持 Java 和 Android 的 Local Cache 。目前，支持堆�
 
 下图是 rxcache-core 模块的 uml 类图
 
-![](images/rxcache_uml.png)
+![](https://github.com/fengzhizi715/RxCache/blob/master/images/rxcache_uml.png)
