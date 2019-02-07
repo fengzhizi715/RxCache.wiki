@@ -167,6 +167,11 @@ public class DiskImpl implements Disk {
     private File cacheDirectory;
     private Converter converter;
 
+    public DiskImpl(File cacheDirectory) {
+
+        this(cacheDirectory,new GsonConverter());
+    }
+
     public DiskImpl(File cacheDirectory,Converter converter) {
 
         this.cacheDirectory = cacheDirectory;
