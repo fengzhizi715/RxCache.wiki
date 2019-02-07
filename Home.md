@@ -16,7 +16,7 @@ RxCache 是一款支持 Java 和 Android 的 Local Cache 。目前，支持堆�
 * 支持 Retrofit 风格使用缓存
 * 支持 RxJava 2
 
-# 三. RxCache 的设计：
+# RxCache 的设计：
 
 下图是 rxcache-core 模块的 uml 类图
 
