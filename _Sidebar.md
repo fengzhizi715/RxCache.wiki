@@ -1,6 +1,7 @@
 ## Getting Started
 
-* [Getting Started with RxCache](https://github.com/fengzhizi715/RxCache/wiki)
+* [RxCache](https://github.com/fengzhizi715/RxCache/wiki#rxcache)
+* [功能特点](https://github.com/fengzhizi715/RxCache/wiki#feature)
 
 ## 
 
