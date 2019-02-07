@@ -1,6 +1,6 @@
-在 example 模块下，包括了一些常见 Java 使用的例子。
+在 example 模块下，包含了一些常见 Java 使用的例子。
 
-例如，最简单的使用：
+## 最简单的使用
 
 ```java
 import com.safframework.rxcache.RxCache;
@@ -41,7 +41,7 @@ public class Test {
 }
 ```
 
-带 ExpireTime 的缓存测试：
+## 带 ExpireTime 的缓存测试
 
 ```java
 import com.safframework.rxcache.RxCache;
@@ -79,7 +79,9 @@ public class TestWithExpireTime {
 }
 ```
 
-跟 Spring 整合并且 Memory 的实现使用 GuavaCacheImpl：
+## 跟 Spring 整合
+
+Memory 的实现使用 GuavaCacheImpl
 
 ```java
 import com.safframework.rxcache.RxCache;
