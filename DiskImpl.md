@@ -1,1 +1,0 @@
-在 Disk 的实现类 DiskImpl 中，它的构造方法注入了 Converter 接口
