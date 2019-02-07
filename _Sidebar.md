@@ -20,8 +20,9 @@
   * off-heap
 * Persistence
   * Disk
-* [Spring](https://github.com/fengzhizi715/RxCache/wiki/Java#%E8%B7%9F-spring-%E6%95%B4%E5%90%88)
 * Cache Statistics
+* [Spring](https://github.com/fengzhizi715/RxCache/wiki/Java#%E8%B7%9F-spring-%E6%95%B4%E5%90%88)
+
 
 ## Android
 
