@@ -21,3 +21,13 @@ RxCache 是一款支持 Java 和 Android 的 Local Cache 。目前，支持堆�
 下图是 rxcache-core 模块的 uml 类图
 
 ![](https://github.com/fengzhizi715/RxCache/blob/master/images/rxcache_uml.png)
+
+RxCache 包含了两级缓存： Memory 和 Persistence 。
+
+Memory 的默认实现 FIFOMemoryImpl、LRUMemoryImpl、LFUMemoryImpl 分别使用 FIFO、LRU、LFU 算法来缓存数据。
+
+在 extra 模块还有 Guava Cache、Caffeine 的实现。它们都是成熟的 Local Cache，如果不想使用默认的 MemoryImpl ，完全可以使用 extra 模块成熟的替代方案。
+
+Persistence 的接口跟 Memory 很类似。
+
+考虑到持久层包括 Disk、DB。于是分别单独抽象了 Disk、DB 接口继承 Persistence。
