@@ -12,9 +12,14 @@
   * FIFO
   * LRU
   * LFU
+  * Guava
+  * Caffeine
+  * mapdb
+  * off-heap
+* Persistence
+  * Disk
 
 ## Android
 
 ## Information
 
-* [Change Log]
