@@ -83,7 +83,7 @@ public class TestWithExpireTime {
 }
 ```
 
-通过ttl()方法，返回某个对象的剩余生存时间。
+通过 ttl() 方法，返回某个对象的剩余生存时间。
 
 ```java
 import com.safframework.rxcache.RxCache;
@@ -120,7 +120,7 @@ public class TestTTL {
 
 缓存存放的策略，缓存的对象支持存放到内存、持久层或者两者都存放该对象。
 
-RxCache 通过get()方法可以指定相应的CacheStrategy，从 MEMORY、PERSISTENCE 或 ALL 中获取存储的缓存对象。
+RxCache 通过 get() 方法可以指定相应的 CacheStrategy，从 MEMORY、PERSISTENCE 或 ALL 中获取存储的缓存对象。
 
 ```java
 import com.safframework.rxcache.RxCache;
