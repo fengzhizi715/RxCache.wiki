@@ -2,7 +2,7 @@
 
 ## Basic
 
-缓存基本的用法，可以返回 Observable/Flowable/Single/Maybe 对象，或者直接返回 Record<T> 对象。
+缓存基本的用法，可以返回 Observable/Flowable/Single/Maybe 对象，或者直接返回 Record\<T\> 对象。
 
 ```java
 import com.safframework.rxcache.RxCache;
