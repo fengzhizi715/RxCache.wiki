@@ -50,7 +50,7 @@ public class TestWithSpring {
 
         ApplicationContext ctx = new AnnotationConfigApplicationContext(Config.class);
 
-        RxCache rxCache = ctx.getBean(RxCache.class);
+        RxCache rxCache = (RxCache) ctx.getBean("rxCache");
 
         User u = new User();
         u.name = "tony";
@@ -113,6 +113,8 @@ public class ConfigWithGuava {
 测试一下刚才的整合：
 
 ```java
+package spring;
+
 import com.safframework.rxcache.RxCache;
 import com.safframework.rxcache.domain.Record;
 import domain.User;
@@ -130,7 +132,7 @@ public class TestWithGuava {
 
         ApplicationContext ctx = new AnnotationConfigApplicationContext(ConfigWithGuava.class);
 
-        RxCache rxCache = ctx.getBean(RxCache.class);
+        RxCache rxCache = (RxCache) ctx.getBean("rxCache");
 
         User u = new User();
         u.name = "tony";
