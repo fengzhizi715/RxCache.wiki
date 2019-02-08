@@ -14,8 +14,8 @@
   * FIFO
   * LRU
   * LFU
-  * Guava
-  * Caffeine
+  * [Guava](https://github.com/fengzhizi715/RxCache/wiki/Guava-&-Caffeine#guava)
+  * [Caffeine](https://github.com/fengzhizi715/RxCache/wiki/Guava-&-Caffeine#caffeine)
   * [mapdb](https://github.com/fengzhizi715/RxCache/wiki/mapdb)
   * [off-heap](https://github.com/fengzhizi715/RxCache/wiki/off-heap)
 * Persistence
