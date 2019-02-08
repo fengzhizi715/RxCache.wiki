@@ -43,7 +43,7 @@ public class Test {
 }
 ```
 
-## 带 ExpireTime 的缓存测试
+## Expire Time
 
 缓存保存时，可以带过期时间。
 
@@ -116,7 +116,7 @@ public class TestTTL {
 }
 ```
 
-## CacheStrategy
+## Cache Strategy
 
 缓存存放的策略，缓存的对象支持存放到内存、持久层或者两者都存放该对象。
 
