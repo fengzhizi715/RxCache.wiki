@@ -1,4 +1,4 @@
-## 
+## 使用 Spring 来配置 RxCache
 
 ```java
 package spring;
@@ -28,11 +28,12 @@ public class Config {
 }
 ```
 
+通过 Spring 的 getBean() 方法来获取 RxCache 的对象。
+
 ```java
 package spring;
 
 import com.safframework.rxcache.RxCache;
-
 import com.safframework.rxcache.domain.Record;
 import domain.User;
 import io.reactivex.Observable;
