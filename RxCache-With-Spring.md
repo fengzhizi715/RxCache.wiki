@@ -28,8 +28,7 @@ public class Config {
 }
 ```
 
-通过 Spring 的 getBean() 方法来获取 RxCache 的对象。
-
+通过 Spring 的 getBean() 方法来获取 RxCache。
 ```java
 package spring;
 
