@@ -1,5 +1,7 @@
 mapdb 是一个嵌入式 Java 数据库引擎，mapdb 可以提供内存级别和磁盘级别的缓存。
 
+在 RxCache 中，使用 mapdb 的堆内存。
+
 ```java
 import com.safframework.rxcache.RxCache;
 import com.safframework.rxcache.domain.Record;
