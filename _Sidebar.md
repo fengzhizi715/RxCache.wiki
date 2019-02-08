@@ -19,7 +19,7 @@
   * mapdb
   * [off-heap](https://github.com/fengzhizi715/RxCache/wiki/%E5%A0%86%E5%A4%96%E5%86%85%E5%AD%98)
 * Persistence
-  * Disk
+  * [Disk](https://github.com/fengzhizi715/RxCache/wiki/Disk)
 * [Cache Statistics](https://github.com/fengzhizi715/RxCache/wiki/Cache-Statistics)
 * [Spring](https://github.com/fengzhizi715/RxCache/wiki/RxCache-With-Spring)
 
