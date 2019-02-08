@@ -118,6 +118,8 @@ public class TestTTL {
 
 ## CacheStrategy
 
+缓存存放的策略，缓存支持存放到内存、持久层获取两者都存放。
+
 ```java
 import com.safframework.rxcache.RxCache;
 import com.safframework.rxcache.domain.CacheStrategy;
