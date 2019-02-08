@@ -11,9 +11,9 @@
   * [Cache Strategy](https://github.com/fengzhizi715/RxCache/wiki/Java#cache-strategy)
   * [Annotation](https://github.com/fengzhizi715/RxCache/wiki/Annotation)
 * Memory
-  * FIFO
-  * LRU
-  * LFU
+  * [FIFO](https://github.com/fengzhizi715/RxCache/wiki/FIFO-&-LRU-&-LFU#fifo)
+  * [LRU](https://github.com/fengzhizi715/RxCache/wiki/FIFO-&-LRU-&-LFU#lru)
+  * [LFU](https://github.com/fengzhizi715/RxCache/wiki/FIFO-&-LRU-&-LFU#lfu)
   * [Guava](https://github.com/fengzhizi715/RxCache/wiki/Guava-&-Caffeine#guava)
   * [Caffeine](https://github.com/fengzhizi715/RxCache/wiki/Guava-&-Caffeine#caffeine)
   * [mapdb](https://github.com/fengzhizi715/RxCache/wiki/mapdb)
