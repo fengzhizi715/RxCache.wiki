@@ -2,6 +2,8 @@
 
 ## Basic
 
+缓存基本的用法，可以返回 Observable/Flowable/Single/Maybe 对象，或者直接返回 Record 对象。
+
 ```java
 import com.safframework.rxcache.RxCache;
 import com.safframework.rxcache.domain.Record;
@@ -42,6 +44,8 @@ public class Test {
 ```
 
 ## 带 ExpireTime 的缓存测试
+
+缓存保存时，可以带过期时间。
 
 ```java
 import com.safframework.rxcache.RxCache;
