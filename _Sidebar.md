@@ -1,4 +1,4 @@
-## RxCache
+## Getting Started
 
 * [介绍](https://github.com/fengzhizi715/RxCache/wiki#rxcache)
 * [功能特点](https://github.com/fengzhizi715/RxCache/wiki#feature)
@@ -20,7 +20,7 @@
   * [off-heap](https://github.com/fengzhizi715/RxCache/wiki/%E5%A0%86%E5%A4%96%E5%86%85%E5%AD%98)
 * Persistence
   * Disk
-* Cache Statistics
+* [Cache Statistics](https://github.com/fengzhizi715/RxCache/wiki/Cache-Statistics)
 * [Spring](https://github.com/fengzhizi715/RxCache/wiki/Java#%E8%B7%9F-spring-%E6%95%B4%E5%90%88)
 
 
