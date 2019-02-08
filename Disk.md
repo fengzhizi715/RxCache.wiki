@@ -1,5 +1,19 @@
+Disk 继承了 Persistence，它代表的是磁盘缓存。
 
-## DiskImpl
+```java
+package com.safframework.rxcache.persistence.disk;
+
+import com.safframework.rxcache.persistence.Persistence;
+
+/**
+ * Created by tony on 2018/9/29.
+ */
+public interface Disk extends Persistence {
+
+    int storedMB();
+}
+```
+
 在 Disk 的实现类 DiskImpl 中，它的构造方法注入了 Converter 接口：
 
 ```java
