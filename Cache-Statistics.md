@@ -1,3 +1,4 @@
+RxCache 的 info() 方法用于显示缓存中的信息。
 
 ```java
 import com.safframework.rxcache.RxCache;
@@ -26,15 +27,13 @@ public class TestCacheStatistics {
 }
 ```
 
-rxCache 的 info() 方法用于显示缓存中的信息。
-
-上述代码执行结果：
+执行结果：
 
 ```
 {"memory":{"keys":["test4","test5","test2","test3","test8","test9","test6","test10","test7","test1"],"memoryImpl":"FIFOMemoryImpl","cacheStatistics":{"size":10,"putCount":11,"evictionCount":1,"hitCount":0,"missCount":0}}}
 ```
 
-将其格式化后
+将其格式化后，可以看到cacheStatistics
 ```
 {
 	"memory": {
