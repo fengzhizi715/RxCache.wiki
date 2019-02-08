@@ -20,6 +20,8 @@
   * [off-heap](https://github.com/fengzhizi715/RxCache/wiki/off-heap)
 * Persistence
   * [Disk](https://github.com/fengzhizi715/RxCache/wiki/Disk)
+     * gson
+     * fastjson
 * [Cache Statistics](https://github.com/fengzhizi715/RxCache/wiki/Cache-Statistics)
 * [Spring](https://github.com/fengzhizi715/RxCache/wiki/RxCache-With-Spring)
 
