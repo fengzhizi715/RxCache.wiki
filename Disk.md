@@ -25,7 +25,7 @@ public class DiskImpl implements Disk {
 
 Converter 接口用于对象储存到文件的序列化和反序列化，目前 RxCache 默认支持 Gson，在 extra 模块还有 FastJSONConverter、MoshiConverter。
 
-Converter 的抽象实现类 AbstractConverter 的构造方法注入了 Encryptor 接口：
+Converter 的抽象类 AbstractConverter, 它的构造方法注入了 Encryptor 接口：
 
 ```java
 public abstract class AbstractConverter implements Converter {
@@ -44,7 +44,9 @@ public abstract class AbstractConverter implements Converter {
 }
 ```
 
-Encryptor 接口用于将存储到 Disk 上的数据进行加密和解密，目前 RxCache 支持 AES128 和 DES 两种加密方式。不使用 Encryptor 接口，则存储到 Disk 上的数据是明文，也就是一串json字符串。
+Encryptor 接口用于将存储到 Disk 上的数据进行加密和解密，目前 RxCache 支持 AES128 和 DES 两种加密方式。
+如果不使用 Encryptor 接口，则存储到 Disk 上的数据是明文，也就是一串json字符串。
+如果使用了 Encryptor 的实现类，则存储到 Disk 上的数据是加密后的字符串。
 
 下面展示 DiskImpl 的使用
 
