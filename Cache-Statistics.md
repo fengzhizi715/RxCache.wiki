@@ -1,4 +1,4 @@
-RxCache 的 info() 方法用于显示缓存中的信息。
+RxCache 的 info() 方法用于显示缓存中的信息。如果使用了 memory，则可以看到缓存使用的统计数据。
 
 ```java
 import com.safframework.rxcache.RxCache;
