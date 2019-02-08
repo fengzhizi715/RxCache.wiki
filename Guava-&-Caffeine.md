@@ -1,4 +1,4 @@
-RxCache 包含了 Guava Cache、Caffeine 的实现。它们都是成熟的 Local Cache，如果不想使用 core 模块下 Memory 的实现，完全可以使用它们作为成熟的替代方案。
+RxCache 包含了 Guava Cache、Caffeine 的实现。它们本身就是成熟的 Local Cache，如果不想使用 core 模块下 Memory 的实现，完全可以使用它们作为成熟的替代方案。
 
 ## Guava
 
