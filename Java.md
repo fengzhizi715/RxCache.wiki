@@ -45,7 +45,7 @@ public class Test {
 
 ## Expire Time
 
-缓存保存时，可以带过期时间。
+对象在保存到 RxCache 时，可以拥有过期时间。
 
 ```java
 import com.safframework.rxcache.RxCache;
