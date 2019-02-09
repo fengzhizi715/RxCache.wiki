@@ -23,6 +23,7 @@
      * Serialization
        * gson
        * fastjson
+       * moshi
      * Encryption
        * AES 128
        * DES
