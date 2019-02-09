@@ -23,7 +23,7 @@
      * Serialization
        * gson
        * fastjson
-     * Encrypt
+     * Encryption
        * AES 128
        * DES
 * [Cache Statistics](https://github.com/fengzhizi715/RxCache/wiki/Cache-Statistics)
