@@ -24,7 +24,7 @@
        * gson
        * fastjson
      * Encrypt
-       * AES
+       * AES 128
        * DES
 * [Cache Statistics](https://github.com/fengzhizi715/RxCache/wiki/Cache-Statistics)
 * [Spring](https://github.com/fengzhizi715/RxCache/wiki/RxCache-With-Spring)
