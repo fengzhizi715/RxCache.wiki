@@ -118,6 +118,10 @@ public class TestDiskImpl {
 
 ## Serialization
 
+Persistence 默认使用 gson 实现对象的序列化和反序列化，当然也额外支持使用 fastjson、moshi 实现对象的序列化和反序列化。
+
+下面的例子使用 fastjson 
+
 ```java
 import com.safframework.bytekit.utils.Preconditions;
 import com.safframework.rxcache.RxCache;
