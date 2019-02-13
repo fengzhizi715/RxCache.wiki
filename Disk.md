@@ -116,7 +116,9 @@ public class TestDiskImpl {
 }
 ```
 
-## Encrypt
+## Serialization
+
+## Encryption
 
 ```java
 import com.safframework.rxcache.RxCache;
