@@ -24,7 +24,7 @@
        * gson
        * fastjson
        * moshi
-     * Encryption
+     * [Encryption](https://github.com/fengzhizi715/RxCache/wiki/Disk#encrypt)
        * AES 128
        * DES
 * [Cache Statistics](https://github.com/fengzhizi715/RxCache/wiki/Cache-Statistics)
