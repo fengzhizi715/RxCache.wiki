@@ -20,7 +20,7 @@
   * [off-heap](https://github.com/fengzhizi715/RxCache/wiki/off-heap)
 * Persistence
   * [Disk](https://github.com/fengzhizi715/RxCache/wiki/Disk)
-     * Serialization
+     * [Serialization](https://github.com/fengzhizi715/RxCache/wiki/Disk#serialization)
        * gson
        * fastjson
        * moshi
