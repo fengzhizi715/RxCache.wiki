@@ -21,9 +21,9 @@
 * Persistence
   * [Disk](https://github.com/fengzhizi715/RxCache/wiki/Disk)
      * [Serialization](https://github.com/fengzhizi715/RxCache/wiki/Disk#serialization)
-       * gson
-       * fastjson
-       * moshi
+       * Gson
+       * Fastjson
+       * Moshi
        * Kryo
        * Hessian
        * FST
