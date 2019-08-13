@@ -1,3 +1,39 @@
+借助 Kotlin 的特性，规避范型擦除
+
+```kotlin
+        RxCache.config(RxCache.Builder())
+
+        val rxCache = RxCache.getRxCache()
+
+        val list = ArrayList<User>()
+
+        val u1 = User()
+        u1.name = "tony1"
+        u1.password = "123456"
+        list.add(u1)
+
+        val u2 = User()
+        u2.name = "tony2"
+        u2.password = "123456"
+        list.add(u2)
+        rxCache.save<List<User>>("test", list)
+
+        val observable = rxCache.load2Observable<List<User>>("test")
+
+        observable.subscribe {
+            val recordDataList = it.data
+
+            if (Preconditions.isNotBlank(recordDataList)) {
+
+                val user = recordDataList[0]
+                println(user.name)
+                println(user.password)
+            }
+        }
+```
+
+支持使用 Kotlin 的风格保存缓存：
+
 ```kotlin
     RxCache.config(RxCache.Builder())
 
