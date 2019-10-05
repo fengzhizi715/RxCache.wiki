@@ -30,6 +30,4 @@ Memory 的默认实现 FIFOMemoryImpl、LRUMemoryImpl、LFUMemoryImpl 分别使�
 
 RxCache 还有 Guava Cache、Caffeine 单独的模块来实现 Memory。它们都是成熟的 Local Cache，如果不想使用默认的缓存实现，完全可以使用这些模块成熟的替代方案。
 
-Persistence 的接口跟 Memory 很类似。
-
-考虑到持久层包括 Disk、DB。于是分别单独抽象了 Disk、DB 接口继承 Persistence。
+Persistence 的接口跟 Memory 很类似。考虑到持久层可以包括 Disk、DB，于是分别单独抽象了 Disk、DB 接口继承 Persistence。
