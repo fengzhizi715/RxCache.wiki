@@ -37,7 +37,7 @@ public class DiskImpl implements Disk {
 }
 ```
 
-Converter 接口用于对象储存到文件的序列化和反序列化，目前 RxCache 默认支持 Gson，在 extra 模块还有 FastJSONConverter、MoshiConverter。
+Converter 接口用于对象储存到文件的序列化和反序列化，目前 RxCache 默认支持 Gson，在 converter 模块还有 FastJSONConverter、MoshiConverter 等等。
 
 Converter 的抽象类 AbstractConverter, 它的构造方法注入了 Encryptor 接口：
 
@@ -118,7 +118,7 @@ public class TestDiskImpl {
 
 ## Serialization
 
-Persistence 默认使用 gson 实现对象的序列化和反序列化，当然也额外支持使用 fastjson、moshi 实现对象的序列化和反序列化。
+Persistence 默认使用 gson 实现对象的序列化和反序列化，当然也额外支持使用 fastjson、moshi 等等实现对象的序列化和反序列化。
 
 下面的例子使用 fastjson 
 
