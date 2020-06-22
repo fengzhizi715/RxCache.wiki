@@ -291,6 +291,18 @@ public class BaseDiskWithConverter {
 }
 ```
 
+使用 fastjson 实现序列化
+
+```java
+public class TestDiskImplWithFastjson {
+
+    public static void main(String[] args) {
+
+        new BaseDiskWithConverter(new FastJSONConverter());
+    }
+}
+```
+
 ## Encryption
 
 ```java
