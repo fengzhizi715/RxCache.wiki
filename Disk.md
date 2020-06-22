@@ -120,29 +120,12 @@ public class TestDiskImpl {
 
 Persistence 默认使用 gson 实现对象的序列化和反序列化，当然也额外支持使用 fastjson、moshi 等等实现对象的序列化和反序列化。
 
-下面的例子使用 fastjson 
+下面封装了 BaseDiskWithConverter
 
 ```java
-import com.safframework.bytekit.utils.Preconditions;
-import com.safframework.rxcache.RxCache;
-import com.safframework.rxcache.converter.FastJSONConverter;
-import com.safframework.rxcache.domain.Record;
-import com.safframework.rxcache.persistence.disk.impl.DiskImpl;
-import com.safframework.rxcache.reflect.TypeBuilder;
-import domain.User;
-import io.reactivex.Observable;
-import io.reactivex.functions.Consumer;
+public class BaseDiskWithConverter {
 
-import java.io.File;
-import java.lang.reflect.Type;
-import java.util.*;
-
-/**
- * Created by tony on 2018/11/6.
- */
-public class TestDiskImplWithFastjson {
-
-    public static void main(String[] args) {
+    public BaseDiskWithConverter(Converter converter) {
 
         File cacheDirectory = new File("aaa");
 
@@ -151,7 +134,7 @@ public class TestDiskImplWithFastjson {
             cacheDirectory.mkdir();
         }
 
-        DiskImpl diskImpl = new DiskImpl(cacheDirectory,new FastJSONConverter());
+        DiskImpl diskImpl = new DiskImpl(cacheDirectory,converter);
 
         RxCache.config(new RxCache.Builder().persistence(diskImpl));
 
@@ -163,7 +146,7 @@ public class TestDiskImplWithFastjson {
         testSet(rxCache);
     }
 
-    private static void testObject(RxCache rxCache) {
+    public static void testObject(RxCache rxCache) {
 
         User u = new User();
         u.name = "tony";
@@ -184,7 +167,7 @@ public class TestDiskImplWithFastjson {
         });
     }
 
-    private static void testMap(RxCache rxCache){
+    public static void testMap(RxCache rxCache){
 
         Map<String,User> map = new HashMap<>();
 
@@ -228,7 +211,7 @@ public class TestDiskImplWithFastjson {
         });
     }
 
-    private static void testList(RxCache rxCache) {
+    public static void testList(RxCache rxCache) {
 
         List<User> list = new ArrayList<>();
 
@@ -267,7 +250,7 @@ public class TestDiskImplWithFastjson {
         });
     }
 
-    private static void testSet(RxCache rxCache) {
+    public static void testSet(RxCache rxCache) {
 
         Set<User> set = new HashSet<>();
 
