@@ -27,6 +27,7 @@
        * Kryo
        * Hessian
        * FST
+       * Protobuf
      * [Encryption](https://github.com/fengzhizi715/RxCache/wiki/Disk#encryption)
        * AES 128
        * DES
