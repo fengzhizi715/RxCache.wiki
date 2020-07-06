@@ -1,4 +1,5 @@
-借助 Kotlin 的特性，规避范型擦除
+## 范型擦除
+借助 Kotlin 的特性，可以规避范型擦除
 
 ```kotlin
         RxCache.config(RxCache.Builder())
