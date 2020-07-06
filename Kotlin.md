@@ -84,7 +84,10 @@ val rxCache:RxCache by lazy {
             FIFOMemoryImpl()
         }.persistence {
             val cacheDirectory = File(diskCache) // rxCache 持久层存放地址
-            DiskMapImpl(cacheDirectory)
+            if (!cacheDirectory.exists()) {
+                cacheDirectory.mkdir()
+            }
+            OkioImpl(cacheDirectory)
         }
     }
 
