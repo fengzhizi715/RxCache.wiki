@@ -1,4 +1,8 @@
-RxCache 的 info() 方法用于显示缓存中的信息。如果使用了 memory，则可以看到缓存使用的统计数据。
+RxCache 的 info() 方法用于显示缓存中的信息。
+
+## 配置 Memory
+
+如果使用了 memory，则可以看到缓存使用的统计数据。
 
 ```java
 import com.safframework.rxcache.RxCache;
@@ -47,5 +51,39 @@ public class TestCacheStatistics {
 			"missCount": 0
 		}
 	}
+}
+```
+
+## 配置 Persistence
+
+如果使用了 persistence，则可以看到持久层使用
+
+```java
+public class TestCacheStatistics {
+
+    public static void main(String[] args) {
+
+        File cacheDirectory = new File("aaa");
+
+        if (!cacheDirectory.exists()) {
+
+            cacheDirectory.mkdir();
+        }
+
+        DiskImpl diskImpl = new DiskImpl(cacheDirectory);
+
+        RxCache.config(new RxCache.Builder().memory(new FIFOMemoryImpl(10)).persistence(diskImpl));
+
+        RxCache rxCache = RxCache.getRxCache();
+
+        for (int i=0;i<10;i++) {
+
+            rxCache.save("test"+i,i);
+        }
+
+        rxCache.save("test10",10); // 保存第十一个数据，在缓存中移除第一个数据
+
+        rxCache.info();
+    }
 }
 ```
