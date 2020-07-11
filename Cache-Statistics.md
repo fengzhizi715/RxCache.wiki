@@ -56,7 +56,7 @@ public class TestCacheStatistics {
 
 ## 配置 Persistence
 
-如果使用了 persistence，则可以看到持久层使用
+如果使用了 persistence，则可以看到持久层使用的类型和 Converter 的类型。
 
 ```java
 public class TestCacheStatistics {
