@@ -38,6 +38,9 @@
 
 * Config RxCache
 * Type Erasure
+* Kotlin Style
+* Coroutines
+* Function
 
 ## Android
 
