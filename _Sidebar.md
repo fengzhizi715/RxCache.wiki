@@ -36,6 +36,9 @@
 
 ## [Kotlin](https://github.com/fengzhizi715/RxCache/wiki/Kotlin)
 
+* Config RxCache
+* Type Erasure
+
 ## Android
 
 * [RxCache4a](https://github.com/fengzhizi715/RxCache/wiki/Android)
