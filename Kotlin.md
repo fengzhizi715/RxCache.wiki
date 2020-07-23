@@ -151,7 +151,7 @@ fun main() = runBlocking {
 
 ## Function
 
-RxCache 支持使用 getResult() 返回 Result\<T\> 对象
+RxCache 支持使用 getResult() 返回 Result\<T\> 对象，[Result](https://github.com/fengzhizi715/Result) 可以点击查看
 
 > 需要额外使用 rxcache-extension-result 包
 
