@@ -146,6 +146,8 @@ fun main() = runBlocking {
 
 ## Function
 
+RxCache 支持使用 getResult() 返回 Result\<T\> 对象
+
 ```kotlin
     RxCache.config(RxCache.Builder())
 
