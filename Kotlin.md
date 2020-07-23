@@ -99,7 +99,7 @@ val rxCache:RxCache by lazy {
 
 ## Coroutines
 
-RxCache 支持使用 getDeferred() 返回 Deferred<T> 对象，以及使用 getFlow() 返回 Flow<T> 对象。
+RxCache 支持使用 getDeferred() 返回 Deferred\<T\> 对象，以及使用 getFlow() 返回 Flow\<T\> 对象。
 
 ```kotlin
 fun main() = runBlocking {
