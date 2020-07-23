@@ -1,6 +1,6 @@
 ## 初始化 RxCache
 
-由于 RxCache 是单例，我们可以通过 by lazy 对 RxCache 进行配置并初始化。之后就可以在整个程序中使用 RxCache。
+由于 RxCache 是单例，我们可以通过`by lazy`对 RxCache 进行配置并初始化。之后就可以在整个程序中使用 RxCache。
 
 ```kotlin
 val rxCache:RxCache by lazy {
@@ -94,5 +94,50 @@ val rxCache:RxCache by lazy {
     }
 
     println("ttl=" + rxCache.ttl("test2", User::class.java))
+}
+```
+
+## Coroutines
+
+```kotlin
+fun main() = runBlocking {
+
+    RxCache.config(RxCache.Builder())
+
+    val rxCache = RxCache.getRxCache()
+
+    rxCache.saveFunc("test1") {
+        val u = User()
+        u.name = "tony"
+        u.password = "123456"
+        u
+    }
+
+    rxCache.saveFunc("test2") {
+        "hello world"
+    }
+
+    rxCache.saveFunc("test3") {
+        0
+    }
+
+    val deferred1 =  rxCache.getDeferred<User>("test1",User::class.java)
+
+    val deferred2 = rxCache.getDeferred<String>("test2",String::class.java)
+
+    println(deferred1.await().name + "," + deferred2.await())
+
+    rxCache.getFlow<Int>("test3",String::class.java)
+            .map {
+                var sum = it
+                for (i in 1..100) {
+                    sum += i
+                }
+                sum
+            }
+            .flowOn(IO)
+            .collect{
+                println(it)
+            }
 }
 ```
