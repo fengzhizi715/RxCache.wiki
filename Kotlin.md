@@ -143,3 +143,39 @@ fun main() = runBlocking {
             }
 }
 ```
+
+## Function
+
+```kotlin
+    RxCache.config(RxCache.Builder())
+
+    val rxCache = RxCache.getRxCache()
+
+    rxCache.saveFunc("test1") {
+        val u = User()
+        u.name = "tony"
+        u.password = "123456"
+        u
+    }
+
+    rxCache.getResult<User>("test1").get()?.takeIf { it is User }?.let {
+        it as User
+
+        print(it.name)
+        println(it.password)
+    }
+
+    rxCache.saveFunc("test2") {
+        "hello world"
+    }
+
+    rxCache.getResult<String>("test2").get()?.takeIf { it is String }?.let {
+        println(it)
+    }
+
+    val result = rxCache.getResult<String>("test2").map {
+        it + ", hello kotlin"
+    }.get()
+
+    println(result)
+```
