@@ -40,7 +40,7 @@
 * [Type Erasure](https://github.com/fengzhizi715/RxCache/wiki/Kotlin#%E8%8C%83%E5%9E%8B%E6%93%A6%E9%99%A4)
 * [Kotlin Style](https://github.com/fengzhizi715/RxCache/wiki/Kotlin#kotlin-style)
 * [Coroutines](https://github.com/fengzhizi715/RxCache/wiki/Kotlin#coroutines)
-* Function
+* [Function](https://github.com/fengzhizi715/RxCache/wiki/Kotlin#function)
 
 ## Android
 
