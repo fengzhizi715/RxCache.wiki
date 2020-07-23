@@ -1,3 +1,24 @@
+## 初始化 RxCache
+
+```kotlin
+val rxCache:RxCache by lazy {
+
+    RxCache.config {                     // 初始化 RxCache, 并配置二级缓存
+        RxCache.Builder().memory {
+            FIFOMemoryImpl()
+        }.persistence {
+            val cacheDirectory = File(diskCache) // rxCache 持久层存放地址
+            if (!cacheDirectory.exists()) {
+                cacheDirectory.mkdir()
+            }
+            OkioImpl(cacheDirectory)
+        }
+    }
+
+    RxCache.getRxCache()
+}
+```
+
 ## 范型擦除
 借助 Kotlin 的特性，可以规避范型擦除
 
@@ -71,26 +92,5 @@
     }
 
     println("ttl=" + rxCache.ttl("test2", User::class.java))
-}
-```
-
-## 初始化 RxCache
-
-```kotlin
-val rxCache:RxCache by lazy {
-
-    RxCache.config {                     // 初始化 RxCache, 并配置二级缓存
-        RxCache.Builder().memory {
-            FIFOMemoryImpl()
-        }.persistence {
-            val cacheDirectory = File(diskCache) // rxCache 持久层存放地址
-            if (!cacheDirectory.exists()) {
-                cacheDirectory.mkdir()
-            }
-            OkioImpl(cacheDirectory)
-        }
-    }
-
-    RxCache.getRxCache()
 }
 ```
