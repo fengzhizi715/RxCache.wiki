@@ -102,6 +102,8 @@ val rxCache:RxCache by lazy {
 
 ## Coroutines
 
+> 需要额外使用 rxcache-extension-coroutines 包
+
 RxCache 支持使用 getDeferred() 返回 Deferred\<T\> 对象，以及使用 getFlow() 返回 Flow\<T\> 对象。
 
 ```kotlin
@@ -150,6 +152,8 @@ fun main() = runBlocking {
 ## Function
 
 RxCache 支持使用 getResult() 返回 Result\<T\> 对象
+
+> 需要额外使用 rxcache-extension-result 包
 
 ```kotlin
     RxCache.config(RxCache.Builder())
