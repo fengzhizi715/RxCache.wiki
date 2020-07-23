@@ -1,6 +1,6 @@
 ## 初始化 RxCache
 
-由于 RxCache 是单例，我们可以通过 by lazy 对 RxCache 进行初始化。之后就可以在整个程序中使用 RxCache
+由于 RxCache 是单例，我们可以通过 by lazy 对 RxCache 进行配置并初始化。之后就可以在整个程序中使用 RxCache。
 
 ```kotlin
 val rxCache:RxCache by lazy {
