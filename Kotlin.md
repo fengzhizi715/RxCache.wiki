@@ -57,7 +57,10 @@ val rxCache:RxCache by lazy {
 ```
 
 ## Kotlin Style
-支持使用 Kotlin 的风格保存缓存：
+
+支持使用 Kotlin 的风格保存缓存
+
+> 需要额外使用 rxcache-extension 包
 
 ```kotlin
     RxCache.config(RxCache.Builder())
